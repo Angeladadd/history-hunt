@@ -1,0 +1,265 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-0.1291, 51.5022] },
+      "properties": {
+        "name": "Churchill War Rooms",
+        "category": "command-centre",
+        "city": "London",
+        "description": "The underground headquarters where Winston Churchill and his inner circle directed the war effort. The bunker complex remains virtually unchanged since the lights were switched off in 1945.",
+        "year": "1939–1945",
+        "website": "https://www.iwm.org.uk/visits/churchill-war-rooms",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Churchill_War_Rooms.jpg/1280px-Churchill_War_Rooms.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-0.7414, 51.9976] },
+      "properties": {
+        "name": "Bletchley Park",
+        "category": "intelligence",
+        "city": "Milton Keynes",
+        "description": "Home of the WWII codebreakers. Alan Turing and thousands of others worked here to crack the Enigma code, a breakthrough credited with shortening the war by two years.",
+        "year": "1939–1945",
+        "website": "https://bletchleypark.org.uk",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Bletchley_Park_Mansion.jpg/1280px-Bletchley_Park_Mansion.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-0.1086, 51.4958] },
+      "properties": {
+        "name": "Imperial War Museum London",
+        "category": "museum",
+        "city": "London",
+        "description": "One of the world's leading war museums, housing extensive collections covering both World Wars and later conflicts. The Holocaust Exhibition is particularly moving.",
+        "year": "Founded 1917",
+        "website": "https://www.iwm.org.uk/visits/iwm-london",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Imperial_War_Museum%2C_London_-_geograph.org.uk.jpg/1280px-Imperial_War_Museum%2C_London_-_geograph.org.uk.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [0.1310, 52.0905] },
+      "properties": {
+        "name": "IWM Duxford",
+        "category": "museum",
+        "city": "Cambridgeshire",
+        "description": "A former RAF and USAAF fighter station, now Europe's largest air museum. Features historic hangars, a stunning American Air Museum, and regular air shows with WWII aircraft.",
+        "year": "1940–1945",
+        "website": "https://www.iwm.org.uk/visits/iwm-duxford",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Duxford_UK_Feb2005.jpg/1280px-Duxford_UK_Feb2005.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-0.0814, 51.5065] },
+      "properties": {
+        "name": "HMS Belfast",
+        "category": "military-site",
+        "city": "London",
+        "description": "A Royal Navy light cruiser that served in WWII, including the D-Day landings. Now permanently moored on the Thames as a museum ship, offering a vivid picture of life at sea during wartime.",
+        "year": "Launched 1938",
+        "website": "https://www.iwm.org.uk/visits/hms-belfast",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/HMS_Belfast_1.jpg/1280px-HMS_Belfast_1.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [1.3089, 51.1279] },
+      "properties": {
+        "name": "Dover Castle & Secret Wartime Tunnels",
+        "category": "command-centre",
+        "city": "Dover",
+        "description": "The secret wartime tunnels beneath Dover Castle served as a military command centre. It was from here that Vice Admiral Bertram Ramsay masterminded the Dunkirk evacuation (Operation Dynamo) in 1940.",
+        "year": "1939–1945",
+        "website": "https://www.english-heritage.org.uk/visit/places/dover-castle/",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Dover_Castle_aerial_view.jpg/1280px-Dover_Castle_aerial_view.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-0.8463, 54.1310] },
+      "properties": {
+        "name": "Eden Camp Modern History Museum",
+        "category": "museum",
+        "city": "Malton, Yorkshire",
+        "description": "A unique museum housed in an original WWII prisoner-of-war camp. Each hut recreates a different aspect of civilian and military life during the war using sights, sounds, and smells.",
+        "year": "1942–1948 (camp)",
+        "website": "https://www.edencamp.co.uk",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Eden_Camp_-_geograph.org.uk.jpg/640px-Eden_Camp_-_geograph.org.uk.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-1.5066, 52.4083] },
+      "properties": {
+        "name": "Coventry Cathedral",
+        "category": "bombing-site",
+        "city": "Coventry",
+        "description": "The ruins of the medieval cathedral, destroyed by the Luftwaffe on 14 November 1940 during the Coventry Blitz, stand alongside the striking modern cathedral as a powerful symbol of reconciliation.",
+        "year": "Bombed 1940",
+        "website": "https://www.coventrycathedral.org.uk",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Coventry_Cathedral_Ruins_with_new_building.jpg/1280px-Coventry_Cathedral_Ruins_with_new_building.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-2.9784, 53.3972] },
+      "properties": {
+        "name": "Western Approaches HQ",
+        "category": "command-centre",
+        "city": "Liverpool",
+        "description": "The top-secret underground bunker from which the Battle of the Atlantic was directed. The operations room has been preserved exactly as it was left in 1945, complete with map plots and communications equipment.",
+        "year": "1941–1945",
+        "website": "https://www.liverpoolwarmuseum.co.uk",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Western_Approaches_-_geograph.org.uk.jpg/640px-Western_Approaches_-_geograph.org.uk.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-1.3106, 50.8025] },
+      "properties": {
+        "name": "D-Day Story Museum",
+        "category": "museum",
+        "city": "Portsmouth",
+        "description": "The only museum in the UK dedicated to the D-Day landings. Houses the magnificent Overlord Embroidery and tells the personal stories of those who took part in the largest seaborne invasion in history.",
+        "year": "D-Day: 6 June 1944",
+        "website": "https://theddaystory.com",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/D-Day_Museum_-_geograph.org.uk.jpg/640px-D-Day_Museum_-_geograph.org.uk.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-3.1791, 51.4816] },
+      "properties": {
+        "name": "Cardiff Castle – WWII Air Raid Shelters",
+        "category": "bombing-site",
+        "city": "Cardiff",
+        "description": "During WWII, the castle walls were used as air raid shelters, protecting up to 1,800 people during the Cardiff Blitz. The tunnels have been restored and can be explored today.",
+        "year": "1941 (Blitz)",
+        "website": "https://www.cardiffcastle.com",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Cardiff_Castle.jpg/1280px-Cardiff_Castle.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-4.1437, 50.3652] },
+      "properties": {
+        "name": "Royal Citadel, Plymouth",
+        "category": "military-site",
+        "city": "Plymouth",
+        "description": "Plymouth was one of the most heavily bombed cities in the UK. The Royal Citadel served as a key coastal defence. The city centre was almost completely destroyed during the Plymouth Blitz of 1941.",
+        "year": "1941 (Blitz)",
+        "website": "https://www.english-heritage.org.uk/visit/places/royal-citadel/",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Royal_Citadel%2C_Plymouth.jpg/1280px-Royal_Citadel%2C_Plymouth.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-1.0872, 50.7988] },
+      "properties": {
+        "name": "Fort Nelson – Royal Armouries",
+        "category": "military-site",
+        "city": "Fareham, Hampshire",
+        "description": "A restored Victorian fort that played a role in WWII coastal defences. Now part of the Royal Armouries, it houses an impressive collection of artillery spanning 600 years.",
+        "year": "1939–1945",
+        "website": "https://royalarmouries.org/venue/fort-nelson/",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Fort_Nelson_-_geograph.org.uk.jpg/640px-Fort_Nelson_-_geograph.org.uk.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-3.5275, 50.7194] },
+      "properties": {
+        "name": "Slapton Sands – Exercise Tiger Memorial",
+        "category": "memorial",
+        "city": "Devon",
+        "description": "Site of Exercise Tiger, a catastrophic D-Day rehearsal in April 1944 where 749 American servicemen were killed. A recovered Sherman tank and memorial stand on the beach in their honour.",
+        "year": "28 April 1944",
+        "website": "https://www.exercisetigermemorial.co.uk",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Exercise_Tiger_Memorial%2C_Slapton_Sands.jpg/640px-Exercise_Tiger_Memorial%2C_Slapton_Sands.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-1.1488, 52.9511] },
+      "properties": {
+        "name": "RAF Museum – National Cold War Exhibition",
+        "category": "museum",
+        "city": "Cosford, Shropshire",
+        "description": "Home to a remarkable collection of WWII aircraft including a Spitfire, Lancaster, and Messerschmitt. The museum also covers the Cold War era with iconic aircraft like the Vulcan bomber.",
+        "year": "Various",
+        "website": "https://www.rafmuseum.org.uk/cosford/",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/RAF_Museum_Cosford.jpg/640px-RAF_Museum_Cosford.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-0.1494, 51.5652] },
+      "properties": {
+        "name": "RAF Museum London",
+        "category": "museum",
+        "city": "London",
+        "description": "Located on the historic Hendon Aerodrome, this museum houses over 100 aircraft. Its WWII collection includes a Spitfire, Hurricane, Lancaster, and the only surviving Halifax bomber.",
+        "year": "Various",
+        "website": "https://www.rafmuseum.org.uk/london/",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/RAF_Museum_London.jpg/640px-RAF_Museum_London.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [1.7275, 52.4806] },
+      "properties": {
+        "name": "Norfolk & Suffolk Aviation Museum",
+        "category": "museum",
+        "city": "Flixton, Suffolk",
+        "description": "Built beside a former WWII airfield (RAF Bungay), this museum commemorates the Allied air forces that operated from East Anglia, including the USAAF 446th Bomb Group.",
+        "year": "1939–1945",
+        "website": "http://www.aviationmuseum.net",
+        "image": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-5.0527, 50.2171] },
+      "properties": {
+        "name": "The Lizard Wireless Station",
+        "category": "intelligence",
+        "city": "Cornwall",
+        "description": "Used during WWII for detecting enemy aircraft and ships. The site played a crucial role in early radar development and coastal surveillance of the English Channel approaches.",
+        "year": "1939–1945",
+        "website": "https://www.nationaltrust.org.uk/lizard-point",
+        "image": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-1.8872, 52.4862] },
+      "properties": {
+        "name": "Highbury Hall – Chamberlain's Home",
+        "category": "memorial",
+        "city": "Birmingham",
+        "description": "The family home of Neville Chamberlain, Prime Minister at the outbreak of WWII. The house and grounds serve as a reminder of the appeasement era and the fateful decision to declare war on Germany.",
+        "year": "1939",
+        "website": "",
+        "image": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-1.0982, 51.2687] },
+      "properties": {
+        "name": "REME Museum",
+        "category": "museum",
+        "city": "Lyneham, Wiltshire",
+        "description": "Tells the story of the Royal Electrical and Mechanical Engineers, formed in 1942. Showcases how REME kept the British Army's equipment running from WWII to the present day.",
+        "year": "1942–present",
+        "website": "https://www.rememuseum.org.uk",
+        "image": ""
+      }
+    }
+  ]
+}
