@@ -40,6 +40,18 @@ Keep the UI human. Do not produce output that looks like a generic AI template.
 - **Flat borders** over rounded pills and glowing accents
 - **Period-appropriate colours** — rust, olive, navy, parchment — chosen to fit the historical subject matter
 
+## Mobile Adaptation
+
+The site must work well on mobile browsers. Follow these conventions:
+
+- **Sidebar as drawer** — on screens ≤860px the sidebar is hidden off-screen and slides in as a drawer with a dark backdrop overlay. Tapping the backdrop or close button dismisses it.
+- **Bottom sheet detail panel** — on mobile the detail panel appears as a bottom sheet (max 55–60vh) instead of a floating card in the corner.
+- **Auto-close sidebar** — selecting a location card on mobile should close the sidebar and fly to the marker on the map.
+- **Touch-friendly targets** — map markers increase to 16px on mobile. Filter buttons and interactive elements should have enough padding for finger taps.
+- **Full-width on small phones** — at ≤500px the sidebar takes the full viewport width.
+- **No horizontal scroll** — all elements must stay within the viewport. Test at 320px minimum width.
+- **Test locally** — use `python3 -m http.server 8080` and Chrome DevTools device toolbar to verify mobile layout before committing.
+
 ## Code Style
 
 - No build step. Every file must work as-is when served statically.

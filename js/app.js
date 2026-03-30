@@ -111,6 +111,9 @@ function renderLocations(features) {
       flyToFeature(feature);
       showDetail(feature);
       setActiveCard(card);
+      if (window.innerWidth <= 860 && window._closeSidebar) {
+        window._closeSidebar();
+      }
     });
 
     list.appendChild(card);
@@ -231,15 +234,22 @@ function highlightCardByName(name) {
 function initSidebarToggle() {
   const toggle = document.getElementById('sidebar-toggle');
   const sidebar = document.getElementById('sidebar');
+  const backdrop = document.getElementById('sidebar-backdrop');
+  const closeBtn = document.getElementById('sidebar-close');
 
-  toggle.addEventListener('click', () => {
-    sidebar.classList.toggle('open');
-  });
+  function openSidebar() {
+    sidebar.classList.add('open');
+    backdrop.classList.add('visible');
+  }
 
-  // Close sidebar when clicking map on mobile
-  document.getElementById('map').addEventListener('click', () => {
-    if (window.innerWidth <= 860) {
-      sidebar.classList.remove('open');
-    }
-  });
+  function closeSidebar() {
+    sidebar.classList.remove('open');
+    backdrop.classList.remove('visible');
+  }
+
+  toggle.addEventListener('click', openSidebar);
+  closeBtn.addEventListener('click', closeSidebar);
+  backdrop.addEventListener('click', closeSidebar);
+
+  window._closeSidebar = closeSidebar;
 }
